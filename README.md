@@ -29,13 +29,13 @@ pip install -r requirements.txt
    - Download the JSON file, rename it to `credentials.json`,
      place it in this project folder
 
-### 3. Get an Anthropic API key
+### 3. Get a Gemini API key
 Set it as an environment variable:
 ```bash
-export ANTHROPIC_API_KEY="your-key-here"
+export GEMINI_API_KEY="your-key-here"
 ```
-(Get one at https://console.anthropic.com/ if you don't have one — or swap
-`ChatAnthropic` in `email_agent.py` for `ChatOpenAI` if you'd rather use
+(Get one at https://aistudio.google.com/api-keys if you don't have one — or swap
+`ChatGoogleGenerativeAI` in `email_agent.py` for `ChatOpenAI` if you'd rather use
 an OpenAI key.)
 
 ### 4. Run it
