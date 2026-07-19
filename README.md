@@ -46,13 +46,13 @@ First run opens a browser window — log in with the same Google account
 you added as a test user, and approve the permissions. After that, it
 runs automatically using the saved `token.json`.
 
-## What to say in your video
+## What Problem is Solved
 - **Problem**: Manually triaging and replying to routine emails is repetitive
 - **Approach**: Gmail API for read/draft access + LangChain agent with two
-  chains (classify, then draft) built on Claude
+  chains (classify, then draft)
 - **Solution**: Walk through a live run — show the terminal log classifying
   a few emails and creating drafts, then show the Drafts folder in Gmail
-- **Tools used**: LangChain, Claude API, Gmail API, Python
+- **Tools used**: LangChain, Gmail API, Python
 - **What you learned**: OAuth flow, prompt design for reliable structured
   outputs (forcing one of 4 labels), keeping AI-generated content safe
   (drafts not auto-sent)
@@ -62,5 +62,4 @@ runs automatically using the saved `token.json`.
 
 ## Safety note
 This only ever *drafts* replies — it never sends emails automatically.
-That's intentional: it makes the demo safe to run on a real inbox and
-gives you a natural place to talk about responsible AI design in your video.
+That's intentional: it makes the demo safe to run on a real inbox.
